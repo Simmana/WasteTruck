@@ -1,0 +1,24 @@
+const express = require('express');
+const router = express.Router();
+
+// Demo login
+router.post('/login', (req, res) => {
+  const { email, password } = req.body;
+  
+  // Demo credentials
+  if (email === 'admin@ecowaste.ai' && password === 'demo123') {
+    res.json({
+      success: true,
+      token: 'demo-token-123',
+      user: {
+        name: 'Demo User',
+        role: 'admin',
+        team: 'PlusUltra'
+      }
+    });
+  } else {
+    res.status(401).json({ error: 'Invalid credentials' });
+  }
+});
+
+module.exports = router;

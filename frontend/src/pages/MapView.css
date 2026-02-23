@@ -1,0 +1,312 @@
+.map-view {
+  min-height: 100vh;
+  background: var(--bg-light);
+}
+
+.map-header {
+  background: var(--white);
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.live-badge {
+  background: var(--danger-color);
+  color: white;
+  font-size: 0.8rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+  margin-left: 0.5rem;
+}
+
+.team-badge {
+  background: var(--primary-gradient);
+  color: white;
+  padding: 0.3rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.map-header nav a {
+  margin: 0 1rem;
+  text-decoration: none;
+  color: var(--text-secondary);
+  padding: 0.5rem 0;
+}
+
+.map-header nav a:hover {
+  color: var(--primary-color);
+}
+
+.map-header nav a.active {
+  color: var(--secondary-color);
+  border-bottom: 2px solid var(--secondary-color);
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--text-secondary);
+}
+
+.logout-btn {
+  padding: 0.5rem 1rem;
+  background: none;
+  border: 1px solid var(--danger-color);
+  color: var(--danger-color);
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background: var(--danger-color);
+  color: white;
+}
+
+.map-main {
+  padding: 2rem;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.map-controls {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.trucks-panel, .bins-panel {
+  background: var(--white);
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+}
+
+.trucks-panel h3, .bins-panel h3 {
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--bg-light);
+}
+
+.trucks-list {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 1rem;
+}
+
+.truck-item {
+  padding: 1rem;
+  border: 1px solid var(--bg-light);
+  border-radius: 8px;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.truck-item:hover {
+  background: var(--bg-light);
+}
+
+.truck-item.selected {
+  border: 2px solid var(--primary-color);
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.truck-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.truck-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.truck-status {
+  padding: 0.2rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.8rem;
+}
+
+.truck-status.active {
+  background: var(--warning-color);
+  color: white;
+}
+
+.truck-status.free {
+  background: var(--success-color);
+  color: white;
+}
+
+.truck-route {
+  margin: 0.5rem 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.truck-stats {
+  display: flex;
+  gap: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.optimize-btn {
+  flex: 2;
+  padding: 0.8rem;
+  background: var(--primary-gradient);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.optimize-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.reset-btn {
+  flex: 1;
+  padding: 0.8rem;
+  background: #f44336;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bins-list {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.bin-control-item {
+  padding: 0.8rem;
+  border-bottom: 1px solid var(--bg-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bin-info {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.bin-id {
+  font-weight: bold;
+  color: var(--primary-color);
+  min-width: 60px;
+}
+
+.bin-fill {
+  font-weight: bold;
+  min-width: 50px;
+}
+
+.bin-address {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.bin-actions select {
+  padding: 0.3rem;
+  border: 1px solid var(--bg-light);
+  border-radius: 4px;
+}
+
+.map-container {
+  background: var(--white);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.map-legend {
+  background: var(--white);
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend-color {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+}
+
+.legend-line {
+  width: 30px;
+  height: 4px;
+  border: 2px solid;
+  border-radius: 2px;
+}
+
+.bin-popup {
+  min-width: 200px;
+  padding: 0.5rem;
+}
+
+.bin-popup strong {
+  color: var(--text-primary);
+}
+
+/* Кастомные стили для Leaflet */
+.custom-bin-icon {
+  background: transparent;
+  border: none;
+}
+
+.leaflet-container {
+  z-index: 1;
+}
+
+.leaflet-popup-content {
+  margin: 10px;
+}
+
+@media (max-width: 768px) {
+  .map-controls {
+    grid-template-columns: 1fr;
+  }
+  
+  .map-legend {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
